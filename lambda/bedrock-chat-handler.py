@@ -9,6 +9,8 @@ import json
 import boto3
 from datetime import datetime
 
+import utils.transport
+import utils.session
 # Initialize Bedrock client
 bedrock = boto3.client('bedrock-runtime', region_name='us-west-1')
 dynamodb = boto3.resource('dynamodb', region_name='us-west-1')
